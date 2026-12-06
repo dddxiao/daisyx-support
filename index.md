@@ -1,6 +1,6 @@
 # DaisyX Support
 
-**DaisyX — Daisy's Nap Quest** is a cozy, gentle iPhone game about Daisy, a real senior beagle, born in 2013,, and her favourite places to nap. While she sleeps, dream bubbles float up. Collect them, find her new nap spots, and watch her dreams.
+**DaisyX — Daisy's Nap Quest** is a cozy, gentle iPhone game about Daisy, a real senior beagle, born in 2013, and her favourite places to nap. While she sleeps, dream bubbles float up. Collect them, find her new nap spots, and watch her dreams.
 
 ## How to play
 1. **Collect dream bubbles.** A new bubble floats up every 30 seconds, even while the app is closed. Tap them to turn them into **Zzz**. The dream jar holds up to 50, so there's never a rush.
